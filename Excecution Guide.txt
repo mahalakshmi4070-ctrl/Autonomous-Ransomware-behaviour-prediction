@@ -1,0 +1,13 @@
+1. open Jupyter/VS code 
+2. Upload the "ransomware Predictor" file and the  "cleaned_dataset" file in the same repositroy
+3. Now the ML model is Trained Model
+4. copy the model Path and keep the "app" file in the same folder 
+5. open cmd prompt and install all the requirements 
+    ex : python -m pip install streamlit
+         :  python -m pip install pstuil (for external devices)
+6. To edit the dashboard code - right click on the file and click on open with - notepad
+7. Now, open cmd prompt and enter the following cmd where pkl (ML model) file and app.py files were saved 
+      : python -m streamlit run app.py
+8.select the drive which you suspect and run scan 
+
+please use co-pilot in github to run the project easily and to keep error free
